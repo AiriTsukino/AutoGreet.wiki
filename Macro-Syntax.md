@@ -1,4 +1,4 @@
-AutoGreet supports a limited, safe macro syntax.
+AutoGreet supports a limited, safe macro syntax. See Help tab in AutoGreet settings for full list of supported syntax and emotes.
 
 Supported examples:
 
