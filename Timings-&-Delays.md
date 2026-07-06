@@ -14,7 +14,7 @@ These add some delay before running things to keep things spaced out and the que
 
 Go to **Settings > General > Greeting behavior**.
 
-Enable **Greeting timer for returning visitors** to allow a greeted visitor to be greeted again after they leave and re-enter.
+Enable **Greeting timer for returning visitors** to allow a greeted visitor to be greeted again after they leave and re-enter during the same AutoGreet Session. Default behavior without this will only greet each guest once per session then you will need to use **Reset Session** on the main tab to reset AutoGreet for a new night of greetings.
 
 Important behavior:
 
