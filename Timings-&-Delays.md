@@ -1,4 +1,4 @@
-## Recommended Timing
+## Recommended Queue Timings
 
 Go to **Settings > General > Queue timing**.
 
