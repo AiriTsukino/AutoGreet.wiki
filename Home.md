@@ -2,7 +2,9 @@ AutoGreet Wiki AutoGreet is a Dalamud plugin for Final Fantasy XIV venue hosts. 
 
 Install Add the plugin repo in Dalamud:
 
+```text
 https://raw.githubusercontent.com/AiriTsukino/AiriPluginHub/main/pluginmaster.json
+```
 
 Then install AutoGreet from the plugin installer.
 
