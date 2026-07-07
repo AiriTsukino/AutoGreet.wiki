@@ -33,4 +33,4 @@ In **Settings > Venues > Extra active macros for custom regions**, you can creat
 
 Example use:
 
-A visitor enters a beach-party directions region and receives a special directions message without being marked as greeted for the main venue queue.
+A visitor enters a region at a ward entrance for a beach-party and receives a special directions message without being marked as greeted for the main venue queue in the separate beach region.
