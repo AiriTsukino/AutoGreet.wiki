@@ -8,10 +8,12 @@ https://raw.githubusercontent.com/AiriTsukino/AiriPluginHub/main/pluginmaster.js
 
 Then install AutoGreet from the plugin installer.
 
-Commands /autogreet
+Commands 
+
+`/autogreet`
 
 Opens or closes the main AutoGreet window.
 
-/autogreetsettings
+`/autogreetsettings`
 
 Opens or closes the settings window.
